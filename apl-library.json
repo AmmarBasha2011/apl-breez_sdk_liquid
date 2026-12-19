@@ -1,0 +1,20 @@
+{
+  "name": "breez_sdk_liquid",
+  "package": "breez-sdk-liquid",
+  "version": "1.0.0",
+  "title": "مكتبة breez_sdk_liquid للغة APL",
+  "description": "مكتبة breez_sdk_liquid للغة APL. كلمات عربية للغة APL تلف حزمة breez_sdk_liquid.",
+  "entry": "breez_sdk_liquid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "breez-sdk-liquid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "breez_sdk_liquid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-breez_sdk_liquid"
+}
