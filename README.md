@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة breez_sdk_liquid للغة APL
 
 مكتبة breez_sdk_liquid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `breez_sdk_liquid`.
